@@ -1,0 +1,111 @@
+ALEKSANDR DUBROVN
+Email: utesttest05@gmail.com Location: Remote
+QA Engineer with experience testing web and mobile applications, including fintech platforms, CRM systems, and gaming products. Skilled in functional, exploratory, and regression testing with a focus on identifying defects in user workflows and business logic. Experienced in API testing using Postman, analyzing network requests in browser DevTools, and using basic SQL queries to verify data in databases. Familiar with Agile development processes and issue tracking tools such as Jira and YouTrack. Detail-oriented with a strong analytical approach to investigating issues and improving product quality.
+
+Core Skills
+Testing
+Manual Testing, Functional Testing, Regression Testing, Smoke Testing, Exploratory Testing, End-to-End Testing, System Testing, Acceptance Testing, UI Testing, Usability Testing
+Web & API
+REST API Testing, HTTP/HTTPS, JSON Validation, Network Request Analysis, Client–Server Architecture
+Mobile Testing
+iOS Testing, Android Testing, Cross-Device Testing, Responsive / Adaptive Layout Testing, Compatibility Testing, Mobile UI/UX Testing
+Databases
+Basic SQL queries, data validation using MySQL and DBeaver
+
+Tools
+Charles Proxy
+Chrome DevTools
+Postman
+BrowserStack
+iMazing
+TestFlight
+Firebase
+Android Studio
+Tracking & Process
+ YouTrack
+Agile, Scrum, Kanban, Scrumban
+SDLC, STLC, Release Testing, Multi-environment Testing
+
+DevOps & CI/CD
+Basic understanding of CI/CD pipelines, automated build and deployment processes, familiarity with build verification during testing and working with test environments after deployment
+Web3
+Crypto Wallets, Smart Contract Interaction, Blockchain Transaction Analysis
+
+Work Experience
+Crowdtesting Projects
+via Applause / uTest
+2019 – 2022
+Participated in crowdtesting cycles for web and mobile applications targeting European markets (Germany and Switzerland). Performed manual testing across multiple devices and environments focusing on functional behavior, usability, and UI validation.
+Responsibilities
+• Manual functional testing of web and mobile applications
+• UI/UX and usability testing across different devices and screen sizes
+• Testing responsive and adaptive layouts
+• Identifying and reporting defects with clear reproduction steps
+• Verification of application behavior across browsers, devices, and environments
+Tested Platforms & Applications
+• wetter.de
+• BILD
+• n-tv
+• Tchibo mobile app
+• REWE online shop
+• TVNOW
+• Pluto TV
+• Swisscom digital services
+• Slack
+• Deichmann mobile app
+Test Team Lead (TTL) — Coin Master (Android / iOS)
+Contract Project — via uTest
+• Managed and coordinated mobile testing cycles for Android and iOS versions
+• Reviewed, validated, and approved bug reports submitted by testers
+• Wrote and maintained test cases for testing cycles
+• Provided guidance and support to testers during active test runs
+• Assisted testers with bug reproduction and reporting standards
+• Ensured proper test coverage and quality of bug reports
+ • Tested gameplay flows, UI behavior, and functional stability across mobile devices
+
+Manual QA Tester — Medical Equipment Management Web System
+
+2023 – 2024
+Project: internal web system used by a company selling medical equipment. The platform was used to manage devices, track orders, and handle service requests.
+Responsibilities:
+* Manual testing of a web-based internal system
+
+* Functional testing of forms and user workflows
+
+* Creating and executing test cases and checklists
+
+* Reporting bugs and verifying fixes
+
+* Basic API checks using Postman
+
+* Checking network requests in browser DevTools
+
+* Basic SQL queries to verify data in the database
+
+Tested features included:
+   * equipment registration and management
+
+   * order processing
+
+   * service and maintenance requests
+
+   * user roles and permissions
+
+   * data validation in forms
+
+QA Engineer (Manual)
+
+Manual QA Engineer
+Confidential Company (NDA) — Fintech / Trading Platform
+2024 – 2025 
+Worked on testing a web-based CRM system and trading platform used for client management, account operations, and financial workflows.
+Responsibilities
+• Performed manual testing of CRM features related to client accounts, orders, and account management
+• Tested financial workflows including account creation, balance operations, and trading-related actions
+• Executed functional, regression, smoke, and exploratory testing during feature development and before releases
+• Conducted API testing of REST endpoints using Postman, validating request/response structures and status codes
+• Verified data consistency in the database using SQL queries
+• Investigated issues using browser developer tools and analyzed application behavior during testing
+• Created and maintained test cases and test scenarios in Allure TestOps
+• Reported and tracked defects in YouTrack, collaborating with developers during bug investigation and fix verification
+• Participated in Agile/Scrum processes including daily stand-ups, sprint planning, and task discussions
