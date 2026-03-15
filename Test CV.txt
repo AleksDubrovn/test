@@ -109,3 +109,5 @@ Responsibilities
 • Created and maintained test cases and test scenarios in Allure TestOps
 • Reported and tracked defects in YouTrack, collaborating with developers during bug investigation and fix verification
 • Participated in Agile/Scrum processes including daily stand-ups, sprint planning, and task discussions
+
+123456
